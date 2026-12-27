@@ -1,5 +1,3 @@
-# Smart-Object-Detection-Servo-Control
-Arduino-based object detection system using an ultrasonic sensor and servo motor, simulated using Wokwi.
 # Smart Object Detection and Automatic Servo Control System
 
 ## 1. Introduction
