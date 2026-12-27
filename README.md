@@ -70,10 +70,10 @@ Wokwi Online Simulator
 ## 10. Conclusion
 
 The project demonstrates successful sensor interfacing and actuator control using Arduino. The ultrasonic sensor measures object distance, and the servo motor responds according to the programmed distance threshold.
-11. Wokwi Online Simulation
+
+## 11. Wokwi Online Simulation
 
 The project was developed and tested using the Wokwi online simulator.
-
 Simulation Link:
 
 https://wokwi.com/projects/484534111128864769
